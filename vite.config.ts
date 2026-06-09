@@ -26,7 +26,8 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      // Alias @ to the src directory
+      '@/components': path.resolve(__dirname, './src/app/components'),
+      '@/lib/utils': path.resolve(__dirname, './src/app/components/ui/utils.ts'),
       '@': path.resolve(__dirname, './src'),
     },
   },
